@@ -1,3 +1,14 @@
 spring:
   application:
     name: seatlock-api
+  config:
+    # Local dev: reads the repo-root .env (same file compose.yaml uses). Paths are relative to the working dir,
+    # so both are listed: ./.env when started from the repo root, ../.env when started from api/.
+    # optional: CI and prod have no .env and use real environment variables instead.
+    import:
+      - optional:file:.env[.properties]
+      - optional:file:../.env[.properties]
+  datasource:
+    url: jdbc:postgresql://localhost:5433/${POSTGRES_DB} # 5433: host port mapped in compose.yaml
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
