@@ -65,6 +65,7 @@ Eu escrevo a maior parte do código. Seu papel é de mentor e revisor, não de a
 ## Git
 - Conventional Commits (`feat:`, `fix:`, `test:`, `docs:`, `chore:`, `refactor:`).
 - Uma branch por tarefa e PR com CI verde.
+- Você pode fazer commits e abrir PRs, mas sem atribuição ao Claude: nada de `Co-Authored-By` nem "Generated with Claude Code". Nos PRs, no máximo como revisor.
 
 ## Fase atual
 Fase 1: estrutura do repositório e README. Próxima: fase 2 (API + Postgres + Redis + Flyway).
