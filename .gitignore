@@ -1,0 +1,23 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java / Maven
+target/
+
+# Node / Next.js
+node_modules/
+.next/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
