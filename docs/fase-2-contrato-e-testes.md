@@ -150,3 +150,6 @@ As datas das sessões são relativas ao momento da carga (`now() + interval '30 
 
 - **[pendente]** Valor final do `type` nos Problem Details.
 - **[pendente]** Intervalo definitivo do job de expiração.
+- **[pendente]** Erro do `POST /orders/{orderId}/payment` quando a constraint `UNIQUE (showtime_id, seat_id)` recusa o ingresso (cenário em que o Redis perdeu as travas e outro cliente já comprou o assento). Decidir o código HTTP, o `code` e o que acontece com o pedido (continua PENDING após o rollback ou é cancelado).
+- **[pendente]** Resposta do `POST /orders` quando o Redis está fora do ar e a trava não pode ser feita (provavelmente 503, sem criar o pedido). Decidir o `code` e incluir na matriz de testes.
+ 
