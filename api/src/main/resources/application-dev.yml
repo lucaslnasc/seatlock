@@ -1,0 +1,5 @@
+# Local development profile: activate with -Dspring-boot.run.profiles=dev (or "Active profiles" in IntelliJ).
+spring:
+  flyway:
+    # Schema plus sample data. The seed never ships to other environments (D2).
+    locations: classpath:db/migration,classpath:db/seed
