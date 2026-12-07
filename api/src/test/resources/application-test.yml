@@ -1,0 +1,5 @@
+# Test profile: activated with @ActiveProfiles("test") on tests that start the application.
+spring:
+  flyway:
+    # Schema plus sample data: tests rely on the fixed seed ids (D2).
+    locations: classpath:db/migration,classpath:db/seed
